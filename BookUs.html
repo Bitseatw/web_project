@@ -3,145 +3,142 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Book Us - Bloom & Bake</title>
+    <title>Book Us | Bloom & Bake</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Book Bloom & Bake</h1>
-        <p>Make your special moments sweeter and more beautiful!</p>
+        <h1>Bloom & Bake</h1>
+        <p>MAKE YOUR SPECIAL MOMENTS SWEETER AND MORE BEAUTIFUL!</p>
     </header>
 
-    <hr>
-
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="aboutUs.html">About Us</a> |
-        <a href="contactUs.html">Contact Us</a> |
-        <a href="bookUs.html">Book Us</a>
+        <a href="index.html">Home</a>
+        <a href="aboutUs.html">About Us</a>
+        <a href="contactUs.html">Contact Us</a>
+        <a href="bookUs.html">Book Now</a>
     </nav>
 
-    <hr>
-
     <main>
-        <h2>Special Offers</h2>
-        <p>Make your celebrations memorable with our cakes, flowers and special packages.</p>
+        <h2>Let's Make Your Moments Special!</h2>
+        <p>From beautiful birthday cakes to elegant flower arrangements, we're here to make every celebration unforgettable.</p>
 
-        <ul>
-            <li>Birthday cake orders</li>
-            <li>Cake and flower packages</li>
-            <li>Wedding and anniversary cakes</li>
-            <li>Special event decorations</li>
-            <li>Custom gift packages</li>
-        </ul>
+        <section class="offers">
+            <h2>Our Special Services</h2>
+            <div class="offer-list">
+                <div class="offer-item">
+                    <h3>Birthday Celebrations</h3>
+                    <p>Beautiful custom cakes to make your birthday extra special.</p>
+                </div>
+                <div class="offer-item">
+                    <h3>Cake & Flower Packages</h3>
+                    <p>The perfect combination of sweetness and beauty.</p>
+                </div>
+                <div class="offer-item">
+                    <h3>Weddings & Anniversaries</h3>
+                    <p>Elegant cakes and flowers for your unforgettable moments.</p>
+                </div>
+                <div class="offer-item">
+                    <h3>Special Event Decorations</h3>
+                    <p>Lovely decorations to make your celebration beautiful.</p>
+                </div>
+                <div class="offer-item">
+                    <h3>Custom Gift Packages</h3>
+                    <p>Thoughtful gifts designed especially for your loved ones.</p>
+                </div>
+            </div>
+        </section>
 
-        <hr>
+        <section class="booking-section">
+            <h2>Place Your Order</h2>
+            <p>Tell us what you would love to order. We'll help make it happen!</p>
 
-        <h2>Place Your Order</h2>
-        <p>Fill in the form below to tell us what you would like to order.</p>
+            <form class="booking-form" action="#" method="post">
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" name="customerName" placeholder="Enter your full name" required>
 
-        <form action="#" method="post">
+                <label for="customerEmail">Email Address</label>
+                <input type="email" id="customerEmail" name="customerEmail" placeholder="Enter your email address" required>
 
-            <label for="customerName">Full Name:</label><br>
-            <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+251 9XXXXXXXX">
 
-            <br><br>
+                <label>Choose Your Products</label>
+                <div class="product-options">
+                <label><input type="checkbox" name="products[]" value="Birthday Cake"> Birthday Cake</label>
+                <label><input type="checkbox" name="products[]" value="Cake and Flowers"> Cake and Flowers</label>
+                <label><input type="checkbox" name="products[]" value="Flower Bouquet"> Flower Bouquet</label>
+                <label><input type="checkbox" name="products[]" value="Brownies"> Brownies</label>
+                <label><input type="checkbox" name="products[]" value="Cupcakes"> Cupcakes</label>
+                <label><input type="checkbox" name="products[]" value="Mini Cakes"> Mini Cakes</label>
+                <label><input type="checkbox" name="products[]" value="Other"> Other</label>
+                </div>
 
-            <label for="customerEmail">Email Address:</label><br>
-            <input type="email" id="customerEmail" name="customerEmail" placeholder="Enter your email" required>
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" name="quantity" min="1" placeholder="Enter quantity" required>
 
-            <br><br>
+                <label for="orderDate">Preferred Date</label>
+                <input type="date" id="orderDate" name="orderDate" required>
 
-            <label for="phone">Phone Number:</label><br>
-            <input type="tel" id="phone" name="phone" placeholder="+251">
+                <label for="orderDetails">Additional Details</label>
+                <textarea id="orderDetails" name="orderDetails" rows="5" placeholder="Tell us about your preferred design, flavor, colors or other requests..."></textarea>
 
-            <br><br>
+                <div class="form-buttons">
+                    <input type="submit" value="Submit Order">
+                    <input type="reset" value="Clear Form">
+                </div>
+            </form>
+        </section>
 
-            <label for="product">Choose a Product:</label><br>
-            <select id="product" name="product">
-                <option value="birthday cake">Birthday Cake</option>
-                <option value="cake and flowers">Cake and Flowers</option>
-                <option value="flower bouquet">Flower Bouquet</option>
-                <option value="brownies">Brownies</option>
-                <option value="mini cakes">Mini Cakes</option>
-                <option value="other">Other</option>
-            </select>
+        <section class="booking-section">
+            <h2>Book Us for Your Event</h2>
+            <p>Planning something special? Let us be part of your beautiful celebration!</p>
 
-            <br><br>
+            <form class="booking-form" action="#" method="post">
+                <label for="eventName">Full Name</label>
+                <input type="text" id="eventName" name="eventName" placeholder="Enter your full name" required>
 
-            <label for="quantity">Quantity:</label><br>
-            <input type="number" id="quantity" name="quantity" min="1">
+                <label for="eventEmail">Email Address</label>
+                <input type="email" id="eventEmail" name="eventEmail" placeholder="Enter your email address" required>
 
-            <br><br>
+                <label for="eventPhone">Phone Number</label>
+                <input type="tel" id="eventPhone" name="eventPhone" placeholder="+251 9XXXXXXXX">
 
-            <label for="orderDate">Preferred Date:</label><br>
-            <input type="date" id="orderDate" name="orderDate">
+                <label for="eventType">Type of Event</label>
+                <select id="eventType" name="eventType" required>
+                    <option value="">Select your event</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="wedding">Wedding</option>
+                    <option value="anniversary">Anniversary</option>
+                    <option value="engagement">Engagement</option>
+                    <option value="other">Other</option>
+                </select>
 
-            <br><br>
+                <label for="eventDate">Event Date</label>
+                <input type="date" id="eventDate" name="eventDate" required>
 
-            <label for="orderDetails">Additional Details:</label><br>
-            <textarea id="orderDetails" name="orderDetails" rows="5" cols="30" placeholder="Tell us more about your order"></textarea>
+                <label for="eventDetails">Tell Us About Your Event</label>
+                <textarea id="eventDetails" name="eventDetails" rows="5" placeholder="Tell us about your event, decorations, cakes, flowers and anything else you need..."></textarea>
 
-            <br><br>
+                <div class="form-buttons">
+                    <input type="submit" value="Book Your Event">
+                    <input type="reset" value="Clear Form">
+                </div>
+            </form>
+        </section>
 
-            <input type="submit" value="Submit Order">
-            <input type="reset" value="Clear Form">
-
-        </form>
-
-        <hr>
-
-        <h2>Book Us for Your Event</h2>
-        <p>Planning a birthday, wedding, anniversary or another special event? Tell us about it!</p>
-
-        <form action="#" method="post">
-
-            <label for="eventName">Full Name:</label><br>
-            <input type="text" id="eventName" name="eventName" placeholder="Enter your name" required>
-
-            <br><br>
-
-            <label for="eventEmail">Email Address:</label><br>
-            <input type="email" id="eventEmail" name="eventEmail" placeholder="Enter your email" required>
-
-            <br><br>
-
-            <label for="eventType">Type of Event:</label><br>
-            <select id="eventType" name="eventType">
-                <option value="birthday">Birthday</option>
-                <option value="wedding">Wedding</option>
-                <option value="anniversary">Anniversary</option>
-                <option value="engagement">Engagement</option>
-                <option value="other">Other</option>
-            </select>
-
-            <br><br>
-
-            <label for="eventDate">Event Date:</label><br>
-            <input type="date" id="eventDate" name="eventDate">
-
-            <br><br>
-
-            <label for="eventDetails">Event Details:</label><br>
-            <textarea id="eventDetails" name="eventDetails" rows="5" cols="30" placeholder="Describe your event and what you need"></textarea>
-            <br><br>
-            <input type="submit" value="Book Your Event">
-            <input type="reset" value="Clear Form">
-        </form>
-        <hr>
-        <h2>Need Help?</h2>
-        <p>
-            Contact us at
-            <a href="mailto:bloomandbakeshop01@gmail.com">bloomandbakeshop01@gmail.com</a>
-            <br>
-            Phone: +251 988466174
-        </p>
-
+        <section class="contact">
+            <h2>Need Help?</h2>
+            <p>Have questions or need assistance with your booking? We'd love to hear from you!</p>
+            <p><b>Email:</b> <a href="mailto:bloomandbakeshop01@gmail.com">bloomandbakeshop01@gmail.com</a></p>
+            <p><b>Phone:</b> +251 988466174</p>
+        </section>
     </main>
-    <hr>
-    <footer>
-        <p>Copyright &copy; 2026 Bloom & Bake</p>
-    </footer>
 
+    <footer>
+        <p>&copy; 2026 Bloom & Bake. All Rights Reserved.</p>
+        <p>WHERE SWEETNESS MEETS BEAUTY!</p>
+    </footer>
 </body>
 </html>
-
