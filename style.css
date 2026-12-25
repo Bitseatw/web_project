@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -340,6 +339,139 @@ hr {
     border-top: 1px solid #dfb8c4;
     margin: 25px 0;
 }
+.product-options {
+    background-color: #f8e8ed;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.booking-form .product-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    padding: 0;
+    font-weight: normal;
+}
+.booking-form .product-options input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #a95772;
+}
+.menu-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.menu-hero {
+    padding: 35px 20px;
+    background-color: #f7e4e5;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+.menu-hero h2 {
+    color: #9b5b68;
+    font-size: 30px;
+}
+.menu-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 40px 0;
+    scroll-margin-top: 100px;
+}
+.menu-section h2 {
+    color: #9b5b68;
+    margin-bottom: 25px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    align-items: stretch;
+}
+.product-card {
+    width: 100%;
+    min-width: 0;
+    background-color: #fffaf3;
+    border: 1px solid #ead2d2;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(100, 60, 60, 0.10);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(100, 60, 60, 0.16);
+}
+.product-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 270px;
+    object-fit: cover;
+    margin: 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: none;
+}
+.product-card h3 {
+    color: #80515b;
+    margin: 15px 0 10px;
+}
+.product-card p {
+    line-height: 1.6;
+}
+.product-card .price {
+    color: #a34f65;
+    font-weight: bold;
+    margin-top: auto;
+    padding: 12px 0;
+}
+.add-cart {
+    display: block;
+    width: 100%;
+    background-color: #b87583;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+.add-cart:hover {
+    background-color: #925363;
+    color: white;
+}
+.menu-message {
+    background-color: #f7e4e5;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin: 45px 0;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+    .product-card:last-child {
+        grid-column: 1 / -1;
+        width: 50%;
+        justify-self: center;
+    }
+}
 @media (max-width: 600px) {
     body {
         padding: 10px;
@@ -416,25 +548,18 @@ hr {
     .contact {
         padding: 18px;
     }
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+    .product-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+    .product-card img {
+        max-width: 100%;
+        height: 230px;
+    }
 }
-
-.product-options {
-    background-color: #f8e8ed;
-    padding: 15px 20px;
-    border-radius: 10px;
-    margin-top: 10px;
-}
-.booking-form .product-options label {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 8px 0;
-    padding: 0;
-    font-weight: normal;
-}
-.booking-form .product-options input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    margin: 0;
-    accent-color: #a95772;
+.product-card:last-child {
+    grid-column: 2;
 }
